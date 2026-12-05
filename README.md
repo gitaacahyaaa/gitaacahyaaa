@@ -7,7 +7,7 @@
 I enjoy planning, learning new things, and gradually figuring out how applications work behind the scenes.  
 Right now, I’m exploring information systems and web development.
 
-☕ *Powered by curiosity, deadlines, and “why is it broken again?”*
+☕ *"Powered by curiosity, deadlines, and “kok error lagi?”*
 
 </div>
 
