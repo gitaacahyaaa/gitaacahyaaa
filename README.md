@@ -58,11 +58,6 @@ Right now, I’m exploring information systems and web development.
 ![Tinkercad](https://img.shields.io/badge/Tinkercad-1477D1?style=flat-square&logo=tinkercad&logoColor=white)
 ![draw.io](https://img.shields.io/badge/draw.io-F08705?style=flat-square&logo=diagramsdotnet&logoColor=white)
 
-**Data analysis**
-
-![SPSS](https://img.shields.io/badge/SPSS-052FAD?style=flat-square&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-
 I’m also learning about requirements analysis, UML, database design, and software testing.
 
 
