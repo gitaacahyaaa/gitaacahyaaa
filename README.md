@@ -7,8 +7,6 @@
 I enjoy planning, learning new things, and gradually figuring out how applications work behind the scenes.  
 Right now, I’m exploring information systems and web development.
 
-☕ *Powered by curiosity, deadlines, and “cepet banget limit??”*
-
 </div>
 
 ---
